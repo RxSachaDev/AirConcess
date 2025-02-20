@@ -1,5 +1,5 @@
 import "../../styles/product/PageProduct.css";
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import ProductShowcase from "../../components/product/ProductShowcase";
 import ProductDescription from "../../components/product/ProductDescription";
 import Slider from "../../components/product/Slider";
@@ -34,6 +34,9 @@ function PageProduct({mode, onSubmitProduct, model, aircraftId}) {
   const [sliderImgs, updateSliderImgs] = useState([]);
   const [iconImg, setIconImage] = useState(null)
   const [description, setDescription] = useState(null)
+  const [infoMap, setInfoMap] = useState(null)
+  const [latitude, setLatitude] = useState(null)
+  const [longitude, setLongitude] = useState(null)
   const [modelDescription, updateModelDescription] = useState([
     {varName:"range_type", txt:"Rayon d'action", value:"Inconnu"},
     {varName:"manufacturer", txt:"Constructeur", value:"Inconnu"},
@@ -275,6 +278,14 @@ function PageProduct({mode, onSubmitProduct, model, aircraftId}) {
   if (!isIdValid && mode !== "add") {
     return(<ResultPage message='Aucun aéronef correspondant.'/>)
   }
+
+  const handleConfirmInfoMap = (event) => {
+    event.preventDefault()
+    if(longitude && latitude){
+      setInfoMap([latitude, longitude])
+    }
+  }
+
   return (
     <main className="page-product">
       <ProductShowcase
@@ -293,7 +304,17 @@ function PageProduct({mode, onSubmitProduct, model, aircraftId}) {
         onInputChange={handleInputChange}
         modelSelected={model}
       />
-      <ProductMap aircraft={aircraft} modelName={modelName}/>
+      {infoMap ? 
+          <ProductMap infoMap={infoMap}/> : 
+          <div className="info-map">
+              <h2>Informations map</h2>
+              <form action="">
+                <label htmlFor="longitude">Longitude :<input type="number" id="longitude" onChange={(e) => setLongitude(e.target.value)}/></label>
+                <label htmlFor="latitude">Latitude :<input type="number" id="latitude" onChange={(e) => setLatitude(e.target.value)}/></label>
+                <DarkButton onClick={handleConfirmInfoMap}>Confirmer</DarkButton>
+              </form>
+          </div>
+      }
       <Slider images={sliderImgs} mode={mode} onInputChange={handleInputChange}/>
       {mode === "add" && 
       <div className="bottom-product-page">
@@ -310,7 +331,7 @@ function PageProduct({mode, onSubmitProduct, model, aircraftId}) {
               <GrStatusGood color='green'/> Icône insérée
           </div>
         }
-        <p>Description du produit</p>
+        <h2>Description du produit</h2>
         <textarea name="" id="" onChange={(e) => {handleInputChange("description", e.target.value)}}></textarea>
         
         <DarkButton className={"add-button"} onClick={handleSubmit}>Ajouter le nouveau produit</DarkButton>

@@ -4,14 +4,14 @@ import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
 
-const ProductMap = ({ aircraft,modelName }) => {
+const ProductMap = ({ aircraft,modelName, infoMap }) => {
     const defaultCenter = [51, -0.09];
     const [center, setCenter] = useState(defaultCenter);
 
     useEffect(() => {
         if (aircraft?.last_location_latitude && aircraft?.last_location_longitude) {
             setCenter([aircraft.last_location_latitude, aircraft.last_location_longitude]);
-        }
+        } 
     }, [aircraft]);
 
     const customIcon = new L.Icon({
@@ -21,6 +21,22 @@ const ProductMap = ({ aircraft,modelName }) => {
         iconAnchor: [16, 16],
         popupAnchor: [0, -16],
     });
+
+    if (infoMap) {
+        return(
+            <div className='productMap-container'>
+                <MapContainer key={infoMap.join(',')} className='map' center={infoMap} minZoom={4} maxZoom={13} zoom={8} scrollWheelZoom={false}>
+                    <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+                        <Marker position={infoMap} icon={customIcon}>
+                            <Popup className='map-popup'>
+                                <section>
+                                    <p>{`• LAT ${center[0]}, LON ${center[1]}`}</p>
+                                </section>
+                            </Popup>
+                        </Marker>
+                </MapContainer>
+            </div>)
+    }
 
     return (
         <div className='productMap-container'>

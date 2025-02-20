@@ -1500,3 +1500,1059 @@
     [exp] => 1740044083
 )
 
+[20-Feb-2025 14:06:19 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:06:19 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:06:19 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:06:19 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:06:19 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:06:19 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:06:19 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:06:19 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:06:19 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:06:19 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:06:19 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:06:19 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:07:57 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:07:57 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:07:57 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:07:57 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:07:57 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:07:57 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:07:57 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:07:57 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:07:57 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:07:57 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:07:57 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:07:57 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:08:04 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:08:04 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:08:04 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:08:04 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:08:04 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:08:04 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:08:04 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:08:04 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:08:04 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:08:04 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:08:04 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:08:04 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:11:20 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:11:20 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:11:20 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:11:20 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:11:20 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:11:20 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:11:20 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:11:20 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:11:20 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:11:20 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:11:20 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:11:20 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:22 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:22 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:22 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:22 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:22 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:22 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:22 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:22 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:22 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:22 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:22 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:22 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:25 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:25 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:25 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:25 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:25 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:25 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:25 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:25 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:25 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:25 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:25 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:25 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:53 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:53 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:53 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:53 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:53 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:53 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:53 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:53 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:53 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:53 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:15:53 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:15:53 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:19:07 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:19:07 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:19:07 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:19:07 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:19:07 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:19:07 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:19:07 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:19:07 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:19:07 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:19:07 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:19:07 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:19:07 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:20:42 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:20:42 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:20:42 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:20:42 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:20:42 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:20:42 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:20:42 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:20:42 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:20:42 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:20:42 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:20:42 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:20:42 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:21:55 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:21:55 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:21:55 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:21:55 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:21:55 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:21:55 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:21:55 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:21:55 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:21:55 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:21:55 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:21:55 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:21:55 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:26:54 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:26:54 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:26:54 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:26:54 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:26:54 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:26:54 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:26:54 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:26:54 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:26:54 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:26:54 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:26:54 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:26:54 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:30:09 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:30:09 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:30:09 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:30:09 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:30:09 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:30:09 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:30:09 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:30:09 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:30:09 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:30:09 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:30:09 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:30:09 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:32:45 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:32:45 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:32:45 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:32:45 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:32:45 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:32:45 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:32:45 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:32:45 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:32:45 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:32:45 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:32:45 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:32:45 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:39:42 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:42 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:42 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:42 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:39:42 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:42 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:39:42 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:42 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:42 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:39:42 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:42 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:42 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:39:48 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:48 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:48 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:39:48 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:48 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:48 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:39:48 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:48 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:48 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:39:48 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:48 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:39:48 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:41:00 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:41:00 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:41:00 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:41:00 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:41:00 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:41:00 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:41:00 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:41:00 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:41:00 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:41:00 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:41:00 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:41:00 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:44:41 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:44:41 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:44:41 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:44:41 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:44:41 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:44:41 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:44:41 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:44:41 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:44:41 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:44:41 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:44:41 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:44:41 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:46:05 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:46:05 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:46:05 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:46:05 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:46:05 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:46:05 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:46:05 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:46:06 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:46:06 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:46:06 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:46:06 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:46:06 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:50:44 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:50:44 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:50:44 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:50:44 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:50:44 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:50:44 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:50:44 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:50:44 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:50:44 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:50:44 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:50:44 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:50:44 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:55:44 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:55:44 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:55:44 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:55:44 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:55:44 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:55:44 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:55:44 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:55:44 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:55:44 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:55:44 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:55:44 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:55:44 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:58:28 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:58:28 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:58:28 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:58:28 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:58:28 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:58:28 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:58:28 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:58:28 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:58:28 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:58:28 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:58:28 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:58:28 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:59:14 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:59:14 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:59:14 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:59:14 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:59:14 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:59:14 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:59:14 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:59:14 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 14:59:14 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:59:14 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:59:14 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 14:59:14 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 15:00:41 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:00:41 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:00:41 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 15:00:41 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:00:41 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:00:41 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:00:41 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:00:41 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 15:00:41 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 15:00:41 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:00:41 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:00:41 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 15:02:25 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:02:25 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:02:25 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:02:25 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:02:25 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:02:25 UTC] Headers: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:02:25 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 15:02:25 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:02:25 UTC] TOKEN:eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZFVzZXIiOjI0LCJlbWFpbCI6ImZpbGxvdXhmbG9yaWFuNTZAZ21haWwuY29tIiwiaXNBZG1pbiI6MSwiaWF0IjoxNzQwMDYwMzcyLCJleHAiOjE3NDAwNjM5NzJ9.rBF8D-zava7z3XrcFL-mEIotZg1LJj8Lbr76--kXlzQ
+[20-Feb-2025 15:02:25 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 15:02:25 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
+[20-Feb-2025 15:02:25 UTC] payload:Array
+(
+    [idUser] => 24
+    [email] => fillouxflorian56@gmail.com
+    [isAdmin] => 1
+    [iat] => 1740060372
+    [exp] => 1740063972
+)
+
