@@ -176,7 +176,9 @@ function PageProduct({mode, onSubmitProduct, model, aircraftId}) {
     monthlyMaintenanceCost: "",
     estimatedPrice: "",
     isAvailable: 1,
-    description: ""
+    description: "",
+    latitude :"",
+    longitude:""
   });
 
   const [imageData, setImageData] = useState({
@@ -283,6 +285,8 @@ function PageProduct({mode, onSubmitProduct, model, aircraftId}) {
     event.preventDefault()
     if(longitude && latitude){
       setInfoMap([latitude, longitude])
+      handleInputChange("latitude", latitude)
+      handleInputChange("longitude", longitude)
     }
   }
 
@@ -304,16 +308,19 @@ function PageProduct({mode, onSubmitProduct, model, aircraftId}) {
         onInputChange={handleInputChange}
         modelSelected={model}
       />
-      {infoMap ? 
-          <ProductMap infoMap={infoMap}/> : 
-          <div className="info-map">
-              <h2>Informations map</h2>
-              <form action="">
-                <label htmlFor="longitude">Longitude :<input type="number" id="longitude" onChange={(e) => setLongitude(e.target.value)}/></label>
-                <label htmlFor="latitude">Latitude :<input type="number" id="latitude" onChange={(e) => setLatitude(e.target.value)}/></label>
-                <DarkButton onClick={handleConfirmInfoMap}>Confirmer</DarkButton>
-              </form>
-          </div>
+      {mode === "add" ?
+          (infoMap ?  
+            <ProductMap infoMap={infoMap}/> : 
+            <div className="info-map">
+                <h2>Informations map</h2>
+                <form action="">
+                  <label htmlFor="longitude">Longitude :<input type="number" id="longitude" onChange={(e) => setLongitude(e.target.value)}/></label>
+                  <label htmlFor="latitude">Latitude :<input type="number" id="latitude" onChange={(e) => setLatitude(e.target.value)}/></label>
+                  <DarkButton onClick={handleConfirmInfoMap}>Confirmer</DarkButton>
+                </form>
+            </div>
+          ) :
+          <ProductMap aircraft={aircraft} modelName={modelName}/>
       }
       <Slider images={sliderImgs} mode={mode} onInputChange={handleInputChange}/>
       {mode === "add" && 

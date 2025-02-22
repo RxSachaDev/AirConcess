@@ -216,7 +216,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && strpos($_SERVER['REQUEST_URI'], '/a
         $args["monthlyMaintenanceCost"],
         $args["estimatedPrice"],
         $args["isAvailable"],
-        $args["description"]
+        $args["description"],
+        $args["latitude"],
+        $args["longitude"]
     );
     echo json_encode($result);
 }

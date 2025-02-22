@@ -96,7 +96,7 @@ export const getAircraftDescription = async (idAircraft) => {
     }
 }
 
-export const insertAircraft = async (idModel, serialNumber, manufactureYear, flightHours, configuration, recentMaintenance, typicalRoutes, owner, costPerKm, monthlyMaintenanceCost, estimatedPrice, isAvailable, description) => {
+export const insertAircraft = async (idModel, serialNumber, manufactureYear, flightHours, configuration, recentMaintenance, typicalRoutes, owner, costPerKm, monthlyMaintenanceCost, estimatedPrice, isAvailable, description, latitude, longitude) => {
     try {
         const response = await axiosInstance.post('/admin/insert-Aircraft', {
             idModel,
@@ -111,7 +111,9 @@ export const insertAircraft = async (idModel, serialNumber, manufactureYear, fli
             monthlyMaintenanceCost,
             estimatedPrice,
             isAvailable,
-            description
+            description, 
+            latitude,
+            longitude
         });
         return response.data
     } catch (error) {

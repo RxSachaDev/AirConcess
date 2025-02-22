@@ -142,9 +142,9 @@
             echo json_encode($aircraft);
         }
 
-        public static function insertAircraft($idModel, $serialNumber, $manufactureYear, $flightHours, $configuration, $recentMaintenance, $typicalRoutes, $owner, $costPerKm, $monthlyMaintenanceCost, $estimatedPrice, $isAvailable, $description) {
-            if ($idModel != "" && $serialNumber != "" && $manufactureYear != "" && $flightHours != "" && $configuration != "" && $recentMaintenance != "" && $typicalRoutes != "" && $owner != "" && $costPerKm != "" && $monthlyMaintenanceCost != "" && $estimatedPrice != "" && $description != ""){
-                Aircraft::insertAircraft($idModel, $serialNumber, $manufactureYear, $flightHours, $configuration, $recentMaintenance, $typicalRoutes, $owner, $costPerKm, $monthlyMaintenanceCost, $estimatedPrice, $isAvailable, $description);
+        public static function insertAircraft($idModel, $serialNumber, $manufactureYear, $flightHours, $configuration, $recentMaintenance, $typicalRoutes, $owner, $costPerKm, $monthlyMaintenanceCost, $estimatedPrice, $isAvailable, $description, $latitude, $longitude) {
+            if ($idModel != "" && $serialNumber != "" && $manufactureYear != "" && $flightHours != "" && $configuration != "" && $recentMaintenance != "" && $typicalRoutes != "" && $owner != "" && $costPerKm != "" && $monthlyMaintenanceCost != "" && $estimatedPrice != "" && $description != "" && $latitude != "" && $longitude != ""){
+                Aircraft::insertAircraft($idModel, $serialNumber, $manufactureYear, $flightHours, $configuration, $recentMaintenance, $typicalRoutes, $owner, $costPerKm, $monthlyMaintenanceCost, $estimatedPrice, $isAvailable, $description,$latitude, $longitude);
                 return ['success' => true];
             }
             return ['success' => false];

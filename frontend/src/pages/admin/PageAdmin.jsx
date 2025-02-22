@@ -99,7 +99,9 @@ export default function PageAdmin() {
             monthlyMaintenanceCost,
             estimatedPrice,
             isAvailable,
-            description
+            description,
+            latitude,
+            longitude
         } = productData;
 
         let insertedAircraftId = null;
@@ -144,7 +146,9 @@ export default function PageAdmin() {
                 monthlyMaintenanceCost,
                 +estimatedPrice,
                 isAvailable,
-                description
+                description,
+                latitude,
+                longitude
             );
 
             if (!resultInsertAircraft.success) {

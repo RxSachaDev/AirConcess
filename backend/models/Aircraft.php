@@ -92,14 +92,14 @@ class Aircraft
         return $stmt->fetch(PDO::FETCH_ASSOC);
     }
 
-    public static function insertAircraft($idModel, $serialNumber, $manufactureYear, $flightHours, $configuration, $recentMaintenance, $typicalRoutes, $owner, $costPerKm, $monthlyMaintenanceCost, $estimatedPrice, $isAvailable, $description){
+    public static function insertAircraft($idModel, $serialNumber, $manufactureYear, $flightHours, $configuration, $recentMaintenance, $typicalRoutes, $owner, $costPerKm, $monthlyMaintenanceCost, $estimatedPrice, $isAvailable, $description, $latitude, $longitude){
         try {
             $pdo = self::getDB();
             $stmt = $pdo->prepare(
             "
                 Insert into aircraft
                     (model_id, serial_number, manufacture_year, flight_hours, configuration, recent_maintenance, typical_routes, owner, cost_per_km, monthly_maintenance_cost, estimated_price, isAvailable, description)
-                values (?,?,?,?,?,?,?,?,?,?,?,?,?)
+                values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
             ");
             
     
@@ -116,6 +116,8 @@ class Aircraft
             $stmt->bindValue(11, $estimatedPrice);
             $stmt->bindValue(12, $isAvailable);
             $stmt->bindValue(13, $description);
+            $stmt->bindValue(14, $latitude);
+            $stmt->bindValue(15, $longitude);
             
             $stmt->execute();
         } catch (Exception $e) {
